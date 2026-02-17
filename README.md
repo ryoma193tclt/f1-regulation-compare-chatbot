@@ -128,4 +128,5 @@ This system was built to demonstrate:
 
 Ryoma Ikku  
 Information Engineering Student  
-Focus: AI Systems & Technical Architecture
+Focus: Digital Signal Processing (DSP) & Data-Driven Systems
+
