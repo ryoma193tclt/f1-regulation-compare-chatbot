@@ -1,0 +1,25 @@
+# secrets
+.env
+env/
+*.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.uv/
+
+# editor / OS
+.vscode/
+.DS_Store
+
+# generated storage / cache
+rag_storage_2025_2026_clean_v1/
+**/rag_storage_*/
+**/cache/
+**/logs/
+fastf1_cache/
+
+# data (keep out of repo)
+data/
+*.pdf

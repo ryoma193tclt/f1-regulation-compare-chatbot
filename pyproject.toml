@@ -1,0 +1,33 @@
+[project]
+name = "ryoma-internship-fastapi"
+version = "0.1.0"
+description = "FastAPI project for internship"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi[standard]",
+    "uvicorn[standard]",
+    "langchain-openai",
+    "langchain-core",
+    "langchain",
+    "langchain_community",
+    "langchain_text_splitters",
+    "langchain-elasticsearch",
+    "langgraph",
+    "pandas",
+    "pypdf",
+    "bs4",
+    "sqlite_utils",
+    "python-dotenv",
+    "fastf1>=3.4.0",
+    "matplotlib>=3.8.0",
+    "elasticsearch",
+    "lightrag-hku>=1.4.9.8",
+    "networkx",
+    "pyvis",
+    "streamlit",
+    "streamlit_cookies_controller",
+]
+
+[tool.uv]
+link-mode = "copy"
